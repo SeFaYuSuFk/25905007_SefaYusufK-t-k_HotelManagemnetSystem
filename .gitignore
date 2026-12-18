@@ -1,0 +1,6 @@
+01_SourceCode/**/bin/
+01_SourceCode/**/obj/
+.vs/
+*.user
+Calisma_Rehberi_Satir_Satir_Anlatim.pdf
+*.zip
